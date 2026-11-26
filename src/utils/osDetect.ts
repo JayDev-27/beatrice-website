@@ -17,12 +17,8 @@ export function detectOS(): OperatingSystem {
   return 'unknown';
 }
 
-// Bump these when a new release is published.
-const MACOS_VERSION = '2.2.1';
-const WINDOWS_VERSION = '2.2.1';
-
-const MACOS_DMG_URL = `https://github.com/JayDev-27/beatrice-voicechanger-macos/releases`;
-const WINDOWS_SETUP_URL = `https://github.com/JayDev-27/beatrice-voicechanger-windows/releases`;
+const MACOS_DMG_URL = 'https://github.com/JayDev-27/beatrice-voicechanger-macos/releases';
+const WINDOWS_SETUP_URL = 'https://github.com/JayDev-27/beatrice-voicechanger-windows/releases';
 
 export function getDirectDownloadUrl(repoName: string, os?: 'macOS' | 'Windows'): string {
   switch (repoName) {
