@@ -17,8 +17,10 @@ export function detectOS(): OperatingSystem {
   return 'unknown';
 }
 
-const MACOS_DMG_URL = 'https://github.com/JayDev-27/beatrice-voicechanger-macos/releases';
-const WINDOWS_SETUP_URL = 'https://github.com/JayDev-27/beatrice-voicechanger-windows/releases';
+// Direct links to the current release files, so the buttons start the download.
+export const APP_VERSION = '2.2.1';
+const MACOS_DMG_URL = `https://github.com/JayDev-27/beatrice-voicechanger-macos/releases/download/v${APP_VERSION}/Beatrice.Voice.Changer-${APP_VERSION}-arm64.dmg`;
+const WINDOWS_SETUP_URL = `https://github.com/JayDev-27/beatrice-voicechanger-windows/releases/download/v${APP_VERSION}/Beatrice.Voice.Changer.Setup.${APP_VERSION}.exe`;
 
 export function getDirectDownloadUrl(repoName: string, os?: 'macOS' | 'Windows'): string {
   switch (repoName) {
